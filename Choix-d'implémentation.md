@@ -1,5 +1,5 @@
 # Choix d'implémentation
-Pour ce projet, l'équipe a décidé de mettre en place une API qui communiquera à qui le demande les données publiques récoltés.
+Pour ce projet, l'équipe a décidé de mettre en place une API qui communiquera à qui le demande les données publiques récoltées.
 
 
 ## Les données
